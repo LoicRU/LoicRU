@@ -4,14 +4,11 @@
   <img alt="ORUS, Loïc Ruyssen" src="assets/banner-dark.svg" width="100%">
 </picture>
 
-## About
+I'm Loïc, a second-year Software Engineering student at **Epitech**. I build tools that sit between developers and their machines: a linter for AI agent instructions, a disk reclaimer for Windows dev setups, a local-first assistant with a real security model. I also run Mosalea, a marketplace for human artists, with Charlie.
 
-Software Engineering student at **Epitech**, currently in my 2nd year. I work at the intersection of **cybersecurity**, **web development**, and **tooling for LLMs**, and I like turning ideas into things that actually ship.
+**Now:** getting AgentDrift to its first public release. **Looking for:** a software or security internship.
 
-Currently: pushing **AgentDrift** toward its first public release.<br>
-Open to internship opportunities.
-
-## Selected work
+## Projects
 
 <table>
 <tr>
@@ -36,36 +33,22 @@ Open to internship opportunities.
 </tr>
 </table>
 
-## Toolkit
+## Also
 
-**Languages** &nbsp; TypeScript · JavaScript · Python · C# · Java · PHP
+| | |
+|---|---|
+| [square-packing-lab](https://github.com/LoicRU/square-packing-lab) | Square packing simulator: 7 algorithms, exact SAT verification, reproducible benchmarks, runs in the browser. |
+| [cobol-bank](https://github.com/LoicRU/cobol-bank) | Mini core-banking system in GnuCOBOL: transfers, overdraft, monthly batch, fraud detection, web UI. |
 
-**Web & infra** &nbsp; HTML5 · CSS3 · Supabase · Docker
+## Writing
 
-**Tools** &nbsp; Postman · GIMP · Blender
+Long-form guides in French, written to be the page I wish I had when I started.
 
-## Activity
+[**howtogit**](https://github.com/LoicRU/howtogit) Git from first commit to bisect and reflog ·
+[**howtocommit**](https://github.com/LoicRU/howtocommit) commits, Conventional Commits, pull requests ·
+[**howtoreadme**](https://github.com/LoicRU/howtoreadme) writing a good README ·
+[**howtodoc**](https://github.com/LoicRU/howtodoc) documentation that people actually read
 
-<table>
-<tr>
-<td width="55%" valign="top">
-<img src="assets/stats-calendar.svg" alt="Contribution calendar">
-</td>
-<td width="45%" valign="top">
-<img src="assets/stats-languages.svg" alt="Top languages">
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<img src="assets/stats-activity.svg" alt="Activity and community stats" width="100%">
-</td>
-</tr>
-</table>
+## Contact
 
-<sub>Auto-generated weekly via <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>.</sub>
-
-## Elsewhere
-
-[LinkedIn](https://www.linkedin.com/in/lo%C3%AFc-ruyssen-2002a92b1) · [Mosalea](https://mosalea.com) · [AgentDrift](https://github.com/LoicRU/agentdrift)
-
-<sub>ORUS · Loïc Ruyssen</sub>
+[LinkedIn](https://www.linkedin.com/in/lo%C3%AFc-ruyssen-2002a92b1) · [mosalea.com](https://mosalea.com)
