@@ -1,48 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296" role="img" aria-label="Loïc Ruyssen — Creative Technologist: software, security, creative experiments">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A0A0C"/><stop offset="1" stop-color="#121216"/></linearGradient>
-  </defs>
-  <style>
-    @media (prefers-reduced-motion: reduce) { .motion-loop { display: none; } }
-  </style>
-  <rect width="1200" height="296" rx="16" fill="url(#bg)"/>
-
-  <text x="72" y="116" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#F5F5F2">Loïc Ruyssen</text>
-  <rect x="72" y="138" width="0" height="5" rx="2.5" fill="#7C5CFF"><animate attributeName="width" values="0;180" keyTimes="0;1" calcMode="spline" keySplines="0.22 1 0.36 1" dur="0.9s" begin="0.15s" fill="freeze"/></rect>
-  <text x="72" y="184" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#9A9AA2">Creative Technologist — Software · Security · Creative Experiments</text>
-  <text x="72" y="230" font-family="'SFMono-Regular','Consolas','Liberation Mono',monospace" font-size="16" fill="#6E6E78">// Epitech — Software Engineering</text>
-
-  <!-- constellation: one abstract mark per flagship project, linked as a loose network -->
-  <g stroke="#2E2E36" stroke-width="1.2" opacity="0.55" fill="none">
-    <line x1="900" y1="70" x2="1000" y2="110"/>
-    <line x1="1000" y1="110" x2="1060" y2="55"/>
-    <line x1="1000" y1="110" x2="1120" y2="150"/>
-    <line x1="1120" y1="150" x2="970" y2="230"/>
-    <line x1="970" y1="230" x2="880" y2="180"/>
-    <line x1="880" y1="180" x2="900" y2="70"/>
-    <line x1="1060" y1="55" x2="950" y2="40"/>
-  </g>
-  <g class="motion-loop" opacity="0.55" fill="none">
-    <path d="M1060 55 L950 40" stroke="#7C5CFF" stroke-width="1.4" stroke-dasharray="118" stroke-dashoffset="118"><animate attributeName="stroke-dashoffset" values="118;0" dur="1.1s" begin="0.4s" fill="freeze"/></path>
-  </g>
-
-  <circle cx="1000" cy="110" r="3" fill="#9A9AA2"/>
-  <circle cx="880" cy="180" r="3" fill="#9A9AA2"/>
-  <circle cx="950" cy="40" r="3" fill="#9A9AA2"/>
-  <g class="motion-loop">
-    <circle cx="1000" cy="110" r="3" fill="#7C5CFF" opacity="0"><animate attributeName="opacity" values="0;0.65;0" dur="3.6s" repeatCount="indefinite"/></circle>
-  </g>
-
-  <!-- AgentDrift — triangle -->
-  <path d="M900 52 L916 81 L884 81 Z" fill="none" stroke="#7C5CFF" stroke-width="3" stroke-linejoin="round"/>
-
-  <!-- AUREN — hexagon -->
-  <path d="M1074 55 L1067 42.88 L1053 42.88 L1046 55 L1053 67.12 L1067 67.12 Z" fill="none" stroke="#7C5CFF" stroke-width="2.5" stroke-linejoin="round"/>
-
-  <!-- Mosalea — two linked circles -->
-  <circle cx="1120" cy="150" r="16" fill="none" stroke="#7C5CFF" stroke-width="2.5"/>
-  <circle cx="1130" cy="160" r="6" fill="#7C5CFF"/>
-
-  <!-- Better Wiki — diamond -->
-  <path d="M970 214 L986 230 L970 246 L954 230 Z" fill="none" stroke="#7C5CFF" stroke-width="2.5" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="ORUS, Loïc Ruyssen">
+<rect width="1200" height="260" fill="#0E0F11"/>
+<g stroke="#191B1E" stroke-width="1"><line x1="26" y1="0" x2="26" y2="260"/><line x1="52" y1="0" x2="52" y2="260"/><line x1="78" y1="0" x2="78" y2="260"/><line x1="104" y1="0" x2="104" y2="260"/><line x1="130" y1="0" x2="130" y2="260"/><line x1="156" y1="0" x2="156" y2="260"/><line x1="182" y1="0" x2="182" y2="260"/><line x1="208" y1="0" x2="208" y2="260"/><line x1="234" y1="0" x2="234" y2="260"/><line x1="260" y1="0" x2="260" y2="260"/><line x1="286" y1="0" x2="286" y2="260"/><line x1="312" y1="0" x2="312" y2="260"/><line x1="338" y1="0" x2="338" y2="260"/><line x1="364" y1="0" x2="364" y2="260"/><line x1="390" y1="0" x2="390" y2="260"/><line x1="416" y1="0" x2="416" y2="260"/><line x1="442" y1="0" x2="442" y2="260"/><line x1="468" y1="0" x2="468" y2="260"/><line x1="494" y1="0" x2="494" y2="260"/><line x1="520" y1="0" x2="520" y2="260"/><line x1="546" y1="0" x2="546" y2="260"/><line x1="572" y1="0" x2="572" y2="260"/><line x1="598" y1="0" x2="598" y2="260"/><line x1="624" y1="0" x2="624" y2="260"/><line x1="650" y1="0" x2="650" y2="260"/><line x1="676" y1="0" x2="676" y2="260"/><line x1="702" y1="0" x2="702" y2="260"/><line x1="728" y1="0" x2="728" y2="260"/><line x1="754" y1="0" x2="754" y2="260"/><line x1="780" y1="0" x2="780" y2="260"/><line x1="806" y1="0" x2="806" y2="260"/><line x1="832" y1="0" x2="832" y2="260"/><line x1="858" y1="0" x2="858" y2="260"/><line x1="884" y1="0" x2="884" y2="260"/><line x1="910" y1="0" x2="910" y2="260"/><line x1="936" y1="0" x2="936" y2="260"/><line x1="962" y1="0" x2="962" y2="260"/><line x1="988" y1="0" x2="988" y2="260"/><line x1="1014" y1="0" x2="1014" y2="260"/><line x1="1040" y1="0" x2="1040" y2="260"/><line x1="1066" y1="0" x2="1066" y2="260"/><line x1="1092" y1="0" x2="1092" y2="260"/><line x1="1118" y1="0" x2="1118" y2="260"/><line x1="1144" y1="0" x2="1144" y2="260"/><line x1="1170" y1="0" x2="1170" y2="260"/><line x1="1196" y1="0" x2="1196" y2="260"/><line x1="0" y1="26" x2="1200" y2="26"/><line x1="0" y1="52" x2="1200" y2="52"/><line x1="0" y1="78" x2="1200" y2="78"/><line x1="0" y1="104" x2="1200" y2="104"/><line x1="0" y1="130" x2="1200" y2="130"/><line x1="0" y1="156" x2="1200" y2="156"/><line x1="0" y1="182" x2="1200" y2="182"/><line x1="0" y1="208" x2="1200" y2="208"/><line x1="0" y1="234" x2="1200" y2="234"/></g>
+<circle cx="150" cy="130" r="78" fill="#ECECE8"/><line x1="181.75" y1="148.33" x2="102.44" y2="194.12" stroke="#0E0F11" stroke-width="3.51"/><line x1="150.00" y1="166.66" x2="70.69" y2="120.87" stroke="#0E0F11" stroke-width="3.51"/><line x1="118.25" y1="148.33" x2="118.25" y2="56.75" stroke="#0E0F11" stroke-width="3.51"/><line x1="118.25" y1="111.67" x2="197.56" y2="65.88" stroke="#0E0F11" stroke-width="3.51"/><line x1="150.00" y1="93.34" x2="229.31" y2="139.13" stroke="#0E0F11" stroke-width="3.51"/><line x1="181.75" y1="111.67" x2="181.75" y2="203.25" stroke="#0E0F11" stroke-width="3.51"/><polygon points="150.00,166.66 118.25,148.33 118.25,111.67 150.00,93.34 181.75,111.67 181.75,148.33" fill="#0E0F11"/><polygon points="150.00,161.53 122.70,145.76 122.70,114.24 150.00,98.47 177.30,114.24 177.30,145.76" fill="none" stroke="#ECECE8" stroke-width="1.75"/>
+<text x="282" y="132" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="6" fill="#ECECE8">ORUS</text>
+<text x="286" y="172" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="20" fill="#8A8C90">Loïc Ruyssen</text>
+<text x="286" y="202" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="15" fill="#56595F">Epitech, 2nd year · web · security · small games</text>
+<rect x="0.5" y="0.5" width="1199" height="259" fill="none" stroke="#2A2D31"/>
 </svg>

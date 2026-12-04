@@ -25,9 +25,9 @@ jobs:
           plugin_languages_limit: 6
           plugin_languages_analysis_timeout: 15
           extras_css: |
-            .field svg { fill: #7C5CFF; }
-            .field { color: #7C5CFF; }
-            h1, h2, h3 { color: #7C5CFF !important; }
+            .field svg { fill: #8A8C90; }
+            .field { color: #8A8C90; }
+            h1, h2, h3 { color: #8A8C90 !important; }
 
   community:
     runs-on: ubuntu-latest
@@ -43,9 +43,9 @@ jobs:
           template: classic
           base: "activity, community"
           extras_css: |
-            .field svg { fill: #7C5CFF; }
-            .field { color: #7C5CFF; }
-            h1, h2, h3 { color: #7C5CFF !important; }
+            .field svg { fill: #8A8C90; }
+            .field { color: #8A8C90; }
+            h1, h2, h3 { color: #8A8C90 !important; }
 
   calendar:
     runs-on: ubuntu-latest
@@ -63,15 +63,15 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
           extras_css: |
-            .field svg { fill: #7C5CFF; }
-            .field { color: #7C5CFF; }
-            h1, h2, h3 { color: #7C5CFF !important; }
+            .field svg { fill: #8A8C90; }
+            .field { color: #8A8C90; }
+            h1, h2, h3 { color: #8A8C90 !important; }
           extras_js: |
             for (const {a, b} of [
-              {a:"#216e39", b:"#2E2135"},
-              {a:"#30a14e", b:"#4A3A80"},
-              {a:"#40c463", b:"#6B4FD6"},
-              {a:"#9be9a8", b:"#9A8CFF"},
-              {a:"#ebedf0", b:"#2E2E36"},
+              {a:"#216e39", b:"#3A3D42"},
+              {a:"#30a14e", b:"#5E6166"},
+              {a:"#40c463", b:"#8A8C90"},
+              {a:"#9be9a8", b:"#ECECE8"},
+              {a:"#ebedf0", b:"#1F2124"},
             ])
             document.querySelectorAll(`svg g [fill="${a}"]`).forEach(node => node.setAttribute("fill", b))
