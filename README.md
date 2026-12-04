@@ -20,7 +20,7 @@ Open to internship opportunities.
 <p>Platform for artists and buyers, with payments via Stripe Connect so artists get paid directly. Built with Charlie. <a href="https://mosalea.com">mosalea.com</a> · <a href="https://github.com/LoicRU/mosalea.com">showcase code</a></p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/card-auren.svg" alt="AUREN" width="100%">
+<a href="https://github.com/LoicRU/Auren"><img src="assets/card-auren.svg" alt="AUREN" width="100%"></a>
 <p>Security-first personal AI assistant: deny-by-default policy engine, secrets vault, prompt-injection isolation, episodic memory. 150+ automated tests.</p>
 </td>
 </tr>
