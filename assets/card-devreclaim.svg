@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="150" viewBox="0 0 560 150" role="img" aria-label="devreclaim — Windows dev disk cleaner">
+  <rect width="560" height="150" rx="16" fill="#111113"/>
+  <text x="36" y="70" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#F5F5F2">devreclaim</text>
+  <circle cx="42" cy="100" r="6" fill="#7C5CFF"/>
+  <text x="58" y="105" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#9A9AA2">Open source CLI</text>
+  <g transform="translate(470 55)">
+    <rect x="-32" y="-30" width="64" height="60" rx="8" fill="none" stroke="#7C5CFF" stroke-width="4"/>
+    <rect x="-20" y="4" width="40" height="14" rx="3" fill="#7C5CFF"/>
+    <line x1="-20" y1="-14" x2="20" y2="-14" stroke="#7C5CFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 6"/>
+    <line x1="32" y1="18" x2="48" y2="30" stroke="#2E2E36" stroke-width="1.4"/>
+    <circle cx="48" cy="30" r="2.5" fill="#6E6E78"/>
+  </g>
+</svg>

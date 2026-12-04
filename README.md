@@ -22,9 +22,9 @@ Software Engineering student at **Epitech**, currently in my 2nd year. I work at
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/LoicRU/agentdrift"><img src="assets/card-agentdrift.svg" alt="AgentDrift" width="100%"></a>
-<p>Open-source linter that checks whether <code>AGENTS.md</code>, <code>CLAUDE.md</code>, and <code>SKILL.md</code> tell the truth about the repo: commands, paths, versions, package manager.</p>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<a href="https://mosalea.com"><img src="assets/card-mosalea.svg" alt="Mosalea" width="100%"></a>
+<p>Platform for artists and buyers, with payments via Stripe Connect so artists get paid directly. Built with Charlie. <a href="https://mosalea.com">mosalea.com</a> · <a href="https://github.com/LoicRU/mosalea.com">showcase code</a></p>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe">
 </td>
 <td width="50%" valign="top">
 <img src="assets/card-auren.svg" alt="AUREN" width="100%">
@@ -34,14 +34,14 @@ Software Engineering student at **Epitech**, currently in my 2nd year. I work at
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://mosalea.com"><img src="assets/card-mosalea.svg" alt="Mosalea" width="100%"></a>
-<p>Platform for artists and buyers, with payments via Stripe Connect so artists get paid directly. Built with Charlie. <a href="https://mosalea.com">mosalea.com</a> · <a href="https://github.com/LoicRU/mosalea.com">showcase code</a></p>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe">
+<a href="https://github.com/LoicRU/agentdrift"><img src="assets/card-agentdrift.svg" alt="AgentDrift" width="100%"></a>
+<p>Open-source linter that checks whether <code>AGENTS.md</code>, <code>CLAUDE.md</code>, and <code>SKILL.md</code> tell the truth about the repo: commands, paths, versions, package manager.</p>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
 </td>
 <td width="50%" valign="top">
-<img src="assets/card-betterwiki.svg" alt="Better Wiki" width="100%">
-<p>Browser extension that modernizes and personalizes Wikipedia, with a free tier and a Premium tier.</p>
-<img src="https://img.shields.io/badge/Browser_extension-0EA5E9?style=flat-square" alt="Browser extension">
+<a href="https://github.com/LoicRU/devreclaim"><img src="assets/card-devreclaim.svg" alt="devreclaim" width="100%"></a>
+<p>Windows CLI that shows what is eating your dev disk and reclaims it safely: build folders, package caches, and WSL2 virtual disks that never shrink. Dry-run by default.</p>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
 </td>
 </tr>
 </table>
